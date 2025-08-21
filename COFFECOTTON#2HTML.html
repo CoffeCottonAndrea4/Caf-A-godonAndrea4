@@ -696,7 +696,7 @@
         const audio = document.getElementById('music');
         let playing = false;
         btnMusic.addEventListener('click', () => {
-            if (!playing) { audio.play(); btnMusic.textContent = '⏸'; }
+            if (!playing) { audio.play(); btnMusic.textContent = '⏸'; } 
             else { audio.pause(); btnMusic.textContent = '🎵'; }
             playing = !playing;
         });
